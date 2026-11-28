@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm Raven 👋
 
-<!--
-**ravencdat/ravencdat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+C++ and electronics addict. Turning ESP32s and TFT screens into things that shouldn't exist.
 
-Here are some ideas to get you started:
+### 🔧 Tech
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Projects
+- **Raven nRF** — Nextion desk panel that controls my Android phone
+- **Dogrulayici** — My own offline 2FA authenticator in a single HTML file
+- **Raven Music Bot** — Discord music bot with a Windows setup wizard
+
+### ⚙️ Currently building
+Gauntlet OS — ESP32-S3 wrist controller for a pan-tilt camera rig (TEKNOFEST)
+
+### 🔜 Up next
+Alyx Glove — Half-Life: Alyx–inspired wearable with ESP32 + TFT
