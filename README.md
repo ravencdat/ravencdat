@@ -1,4 +1,4 @@
-# Hey, I'm Raven 👋
+# Hey, I'm Raven 
 
 C++ and electronics addict. Turning ESP32s and TFT screens into things that shouldn't exist.
 
@@ -8,13 +8,13 @@ C++ and electronics addict. Turning ESP32s and TFT screens into things that shou
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?logo=espressif&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)
 
-### 🚀 Projects
+### Projects
 - **Raven nRF** — Nextion desk panel that controls my Android phone
 - **Dogrulayici** — My own offline 2FA authenticator in a single HTML file
 - **Raven Music Bot** — Discord music bot with a Windows setup wizard
 
-### ⚙️ Currently building
+### Currently building
 Gauntlet OS — ESP32-S3 wrist controller for a pan-tilt camera rig (TEKNOFEST)
 
-### 🔜 Up next
+### Up next
 Alyx Glove — Half-Life: Alyx–inspired wearable with ESP32 + TFT
