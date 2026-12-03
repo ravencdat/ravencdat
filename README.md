@@ -9,11 +9,10 @@ C++ and electronics addict. Turning ESP32s and TFT screens into things that shou
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?logo=arduino&logoColor=white)
 
 ### Projects
--
--
+
 
 ### Currently building
-Gauntlet OS — ESP32-S3 wrist controller for a pan-tilt camera rig (TEKNOFEST)
+
 
 ### Up next
-Alyx Glove — Half-Life: Alyx–inspired wearable with ESP32 + TFT
+
